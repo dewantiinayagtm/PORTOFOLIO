@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dewanti Inaya Gultom | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400..900&family=Instrument+Serif:ital@0;1&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=UnifrakturMaguntia&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+
+    <div class="global-fog"></div>
+    <canvas id="crimson-stars"></canvas>
+
+
+    <header class="navbar">
+        <div class="nav-brand">D <span>.</span> I <span>.</span> G</div>
+        <nav class="nav-menu">
+            <a href="#slide1">Home</a>
+            <a href="#slide2">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#toolkit">Toolkit</a>
+            <a href="#slide3">Projects</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+
+    <section id="slide1" class="slide-hero">
+        <video autoplay loop muted playsinline class="hero-video" id="parallax-bg">
+      <source src="home_kv_5_chf3_prob4.mp4" type="video/mp4" />
+    </video>
+        <div class="hero-vignette"></div>
+
+        <div class="hero-center" id="parallax-text">
+            <p class="hero-sub">PORTFOLIO</p>
+            <h1 class="hero-title">Dewanti Inaya Gultom</h1>
+            <p class="victorian-role" id="victorian-role">Information Technology Student</p>
+            <p class="hero-bio">
+                Information Technology student at Universitas Muhammadiyah Sumatera Utara. I build things across different fields, slowly but with discipline.
+            </p>
+            <a href="#slide2" class="scroll-whisper">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="whisper-line"></span>
+            </a>
+        </div>
+
+        <div class="fog-dissolve"></div>
+    </section>
+
+
+    <section id="slide2" class="section-area">
+        <div class="container role-grid reveal">
+            <div class="role-text">
+                <span class="tag-pill">ABOUT</span>
+                <h2 class="serif-title">Background</h2>
+
+                <p class="body-text">
+                    Hi, I'm <strong>Dewanti</strong>. Most people call me Naya, and my full name is <strong>Dewanti Inaya Gultom</strong>. I'm currently pursuing my bachelor's degree in Information Technology at Universitas Muhammadiyah Sumatera Utara.
+                </p>
+                <p class="body-text">
+                    Outside of coding, I have a few creative outlets I love exploring. Some days I spend my time writing poetry, short stories, and fanfiction. When I'm in the mood, I also enjoy sketching and practicing digital art. College keeps me busy, so I get to them
+                    less often than I'd like, but I try to create whenever I can.
+                </p>
+
+
+                <span class="focus-label">FOCUS</span>
+                <div class="circle-tabs">
+                    <button class="c-btn active" onclick="switchFocus(0, this)">01</button>
+                    <button class="c-btn" onclick="switchFocus(1, this)">02</button>
+                    <button class="c-btn" onclick="switchFocus(2, this)">03</button>
+                </div>
+
+                <p id="focus-detail" class="focus-note">
+                    <strong>Web Dev &amp; UI/UX</strong>
+                </p>
+            </div>
+
+            <div class="tarot-card-frame">
+                <div class="tarot-inner">
+                    <span class="tarot-roman"></span>
+                    <div class="tarot-emblem">
+                        <img src="photo.png" alt="Dewanti" class="tarot-photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+
+    <section id="skills" class="section-area">
+        <div class="container">
+            <span class="tag-pill">SKILLS</span>
+            <h2 class="serif-title">How Good Am I?</h2>
+
+            <div class="skills-list">
+
+                <div class="skills-list">
+                    <div class="skill-row">
+                        <span class="skill-name">FRONTEND (HTML, CSS, JS)</span>
+                        <div class="skill-track">
+                            <div class="skill-fill" style="width: 75%;"></div>
+                        </div>
+                        <span class="skill-level">75%</span>
+                    </div>
+
+                    <div class="skill-row">
+                        <span class="skill-name">BACKEND (PHP &amp; MYSQL)</span>
+                        <div class="skill-track">
+                            <div class="skill-fill" style="width: 75%;"></div>
+                        </div>
+                        <span class="skill-level">75%</span>
+                    </div>
+
+                    <div class="skill-row">
+                        <span class="skill-name">UI/UX DESIGN</span>
+                        <div class="skill-track">
+                            <div class="skill-fill" style="width: 90%;"></div>
+                        </div>
+                        <span class="skill-level">90%</span>
+                    </div>
+
+                    <div class="skill-row">
+                        <span class="skill-name">PYTHON</span>
+                        <div class="skill-track">
+                            <div class="skill-fill" style="width: 80%;"></div>
+                        </div>
+                        <span class="skill-level">80%</span>
+                    </div>
+
+                    <div class="skill-row">
+                        <span class="skill-name">CREATIVE WRITING</span>
+                        <div class="skill-track">
+                            <div class="skill-fill" style="width: 80%;"></div>
+                        </div>
+                        <span class="skill-level">80%</span>
+                    </div>
+
+                    <div class="skill-row">
+                        <span class="skill-name">DIGITAL ART</span>
+                        <div class="skill-track">
+                            <div class="skill-fill" style="width: 70%;"></div>
+                        </div>
+                        <span class="skill-level">70%</span>
+                    </div>
+                </div>
+
+    </section>
+
+
+    <section id="toolkit" class="section-area">
+        <div class="container">
+            <span class="tag-pill">TOOLKIT</span>
+            <h2 class="serif-title">Tools I Work With</h2>
+
+            <div class="toolkit-boxes">
+
+                <div class="tool-box">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M23.15 2.587L18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448v10.896z"/>
+            </svg>
+                    </div>
+                    <span>VS CODE</span>
+                </div>
+
+
+                <div class="tool-box">
+                    <div class="tool-icon">
+                        <img src="images.png" alt="ibisPaint" class="tool-img ibis-clean" />
+                    </div>
+                    <span>IBIS PAINT</span>
+                </div>
+
+
+                <div class="tool-box">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z"/>
+            </svg>
+                    </div>
+                    <span>FIGMA</span>
+                </div>
+
+
+                <div class="tool-box">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm3.88 15.65c-.82 1.28-2.25 2.02-3.93 2.02-2.88 0-5.05-2.18-5.05-5.35 0-3.28 2.38-5.65 5.42-5.65 1.85 0 3.32.78 3.92 1.85.32.58.02 1.25-.62 1.42-.52.14-1.02-.15-1.32-.62-.42-.65-1.12-1.02-2.02-1.02-1.88 0-3.35 1.58-3.35 3.98 0 2.28 1.35 3.72 3.18 3.72 1.05 0 1.88-.45 2.42-1.22.35-.48.95-.65 1.45-.32.52.32.65.98.3 1.47z"/>
+            </svg>
+                    </div>
+                    <span>CANVA</span>
+                </div>
+
+
+                <div class="tool-box">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+            </svg>
+                    </div>
+                    <span>GITHUB</span>
+                </div>
+
+
+                <div class="tool-box">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/>
+            </svg>
+                    </div>
+                    <span>MEDIUM</span>
+                </div>
+
+
+    </section>
+
+
+    <section id="slide3" class="section-area">
+        <div class="container">
+            <span class="tag-pill">PROJECTS</span>
+            <div class="project-showcase-wrapper">
+                <div id="project-display" class="project-stage">
+                    <div class="project-info">
+                        <span id="proj-tag" class="proj-badge">01 | FEATURED BUILD</span>
+                        <h2 id="proj-title" class="serif-title proj-heading">ELYSPHILIA</h2>
+                        <p id="proj-subtitle" class="proj-sub">
+                            A creative platform to share and explore writing, art, and podcast, built for human-made works.
+
+                        </p>
+                        <p id="proj-desc" class="body-text proj-body">
+                            ElysPhiLia lets users publish poetry, short story, novel, series, fanfiction, art and podcast; label them with tags. Users can filter by tags to choose what they want to explore, and interact with each other directly in comments section and by giving
+                            kudos, with no ads and no algorithm fighting for your attention.</p>
+                        <ul id="proj-features" class="proj-feature-list">
+                            <li><span>❖</span> AUTOMATED EMAIL INVITE & INBOX SYSTEM POWERED BY MAILJET</li>
+                            <li><span>❖</span> AI TEXT DETECTION AND GATEKEEPING VIA HUGGING FACE (FAKESPOT ROBERTA V1 ONNX)</li>
+                            <li><span>❖</span> PUBLISH MULTI-CHAPTER WORKS, SERIES WITH ADVANCED TAGGING SYSTEM</li>
+                            <li><span>❖</span> CUSTOM HTML/CSS WORK SKINS &amp; COMMUNITY INTERACTION</li>
+                        </ul>
+
+                        <div id="proj-tags" class="proj-tech-row">
+                            <span>LARAVEL</span>
+                            <span>PHP &amp; MYSQL</span>
+                            <span>HUGGING FACE ONNX</span>
+                            <span>MAILJET API</span>
+                        </div>
+
+
+                        <a id="proj-link" href="https://elysphilia.wasmer.app/" target="_blank" class="btn-gold-solid">
+              VISIT ELYSPHILIA ↗
+            </a>
+                    </div>
+
+                    <div class="project-preview-frame">
+                        <div class="preview-browser-bar">
+                            <i></i><i></i><i></i>
+                            <span id="proj-url">elysphilia.wasmer.app</span>
+                        </div>
+                        <div id="proj-visual" class="preview-screen">
+                            <img src="preview-elysphilia.png" alt="ElysPhiLia Preview" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="silver-selector-bar">
+                    <button class="sel-arrow" onclick="changeProject(-1)" aria-label="Previous Project">◀</button>
+                    <div class="sel-dots">
+                        <button class="sel-node active" onclick="selectProject(0)">01</button>
+                        <button class="sel-node" onclick="selectProject(1)">02</button>
+                        <button class="sel-node" onclick="selectProject(2)">03</button>
+                    </div>
+                    <button class="sel-arrow" onclick="changeProject(1)" aria-label="Next Project">▶</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="gallery" class="section-area">
+        <div class="container">
+
+            <div class="gallery-header">
+                <div>
+                    <span class="tag-pill">GALLERY</span>
+                    <h2 class="serif-title">ART & WRITING</h2>
+                </div>
+
+                <div class="gallery-tabs">
+                    <button type="button" class="g-tab active" onclick="filterGallery('all', this)">ALL</button>
+                    <button type="button" class="g-tab" onclick="filterGallery('art', this)">ART</button>
+                    <button type="button" class="g-tab" onclick="filterGallery('writing', this)">WRITING</button>
+                </div>
+            </div>
+
+
+
+            <div class="gallery-grid">
+
+
+                <div class="gallery-card art-only-card" data-category="art" onclick="openArtModal(this)">
+                    <div class="art-img-wrap">
+                        <img src="HaKVBOUbAAA2ruC.jpg" alt="Digital Illustration 1" class="full-art-img">
+                    </div>
+                    <div class="art-caption">Eye study &amp; shading practice.</div>
+                </div>
+
+
+                <div class="gallery-card art-only-card" data-category="art" onclick="openArtModal(this)">
+                    <div class="art-img-wrap">
+                        <img src="HaN2zZYbMAEDToj.jpg" alt="Digital Illustration 2" class="full-art-img">
+                    </div>
+                    <div class="art-caption">Klein Moretti x Leonard Mitchell as Anya Butler x Elise Zakaria fanart.</div>
+                </div>
+
+                <div class="gallery-card art-only-card" data-category="art" onclick="openArtModal(this)">
+                    <div class="art-img-wrap">
+                        <img src="{F6E630EC-2718-4C7B-922B-8EC8836A0427}.png" alt="Digital Illustration 3" class="full-art-img">
+                    </div>
+                    <div class="art-caption">My Harry Potter Original Character WIP.</div>
+                </div>
+
+
+
+                <div class="gallery-card writing-only-card" data-category="writing">
+                    <div>
+                        <span class="g-cat">POETRY</span>
+                        <h3>IN THE LAND OF HOPE</h3>
+                        <div class="full-writing-body">
+                            <p>
+                                Lie down upon a garden of roses,<br> let their crimson petals soothe your weariness,<br> before the slumber swallows the last of your warmth.
+                            </p>
+                            <p>
+                                I shall pluck a million memory-stars from the summer sky,<br> and hide them away, close within my grasp,<br> lest anyone should tear them from me—<br> not even the world.
+                            </p>
+                            <p>
+                                Let your endless dream carry you away,<br> while I guard it alone within my embrace,<br> beneath the eternal darkness of the night.
+                            </p>
+                            <p>
+                                Here,<br> in the land of hope.
+                            </p>
+                        </div>
+                    </div>
+                    <a href="https://elysphilia.wasmer.app/users/1/works/27" target="_blank" rel="noopener noreferrer" class="writing-link">READ FULL WORK ↗</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <div id="gallery-modal" class="gallery-modal" onclick="closeGalleryModal(event)">
+        <div class="modal-box">
+            <button type="button" class="modal-close" onclick="closeGalleryModal(event, true)">✕</button>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+
+
+
+    <section id="contact" class="section-area">
+        <div class="container">
+
+            <div class="socials-block">
+                <span class="tag-pill">✦ CONTACTS</span>
+                <h2 class="serif-title">FIND ME HERE</h2>
+
+                <div class="socials-grid">
+                    <a href="https://github.com/dewantiinayagtm" target="_blank" rel="noopener noreferrer" class="social-box">
+                        <span>GITHUB</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/dewanti-inaya-gultom-364859458/" target="_blank" rel="noopener noreferrer" class="social-box">
+                        <span>LINKEDIN</span>
+                    </a>
+                    <a href="https://www.instagram.com/nxayyaa/" target="_blank" rel="noopener noreferrer" class="social-box">
+                        <span>INSTAGRAM</span>
+                    </a>
+                    <a href="https://medium.com/@elysphilia" target="_blank" rel="noopener noreferrer" class="social-box">
+                        <span>MEDIUM</span>
+                    </a>
+                </div>
+            </div>
+
+
+            <div class="mystic-divider"></div>
+
+
+            <div class="contact-split">
+
+
+                <div class="contact-info">
+                    <h2 class="serif-title">LET'S TALK</h2>
+                    <p class="body-text">
+                        Got a project, a collaboration idea, or just want to talk about web dev, writing, and art? Send me a message and I'll reply.
+                    </p>
+                    <p class="contact-alt">
+                        Prefer direct email? Copy my address below:
+                    </p>
+                    <button type="button" class="btn-ghost copy-btn" onclick="copyEmail()">COPY EMAIL ADDRESS ⧉</button>
+                    <div id="copy-notif" class="notif">Email copied to clipboard!</div>
+                </div>
+
+                <form class="contact-form" action="https://formsubmit.co/9f3b110711e00f6d7b7196a4728f3f72" method="POST">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_subject" value="New Message from Portfolio!">
+
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn-gold-solid">SEND MESSAGE ↗</button>
+                </form>
+
+
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <script src="https://unpkg.com"></script>
+    <script src="script.js"></script>
+</body>
+
+<footer class="mystic-footer">
+    <div class="footer-inner">
+        <div class="footer-copy">
+            &copy; <span id="current-year">2026</span> DEWANTI INAYA GULTOM. ALL RIGHTS RESERVED.
+        </div>
+    </div>
+</footer>
+
+
+</html>
