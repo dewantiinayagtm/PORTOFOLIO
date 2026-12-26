@@ -1838,3 +1838,9 @@ canvas {
 .role-grid .focus-label {
     margin-top: 18px !important;
 }
+
+.gallery-card.hidden-card,
+.art-only-card.hidden-card,
+.writing-only-card.hidden-card {
+    display: none !important;
+}
